@@ -83,7 +83,7 @@
 # 🗃 Схема базы данных
 ![ER-диаграмма](https://via.placeholder.com/800x600?text=ER+Diagram+from+Vertabelo)
 
-[📄 SQL-файл для создания БД](https://github.com/fpmi-tp2025/tpmp-gr10b-lab4-sashkapro_18_tushitel)
+[📄 БД](https://github.com/fpmi-tp2025/tpmp-gr10b-lab4-sashkapro_18_tushitel/blob/main/autoshops.db)
 
 ---
 
