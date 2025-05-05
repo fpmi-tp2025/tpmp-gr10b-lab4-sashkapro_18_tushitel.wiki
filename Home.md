@@ -81,7 +81,7 @@
 ---
 <a id="схема-базы-данных"></a>
 # 🗃 Схема базы данных
-![ER-диаграмма](https://via.placeholder.com/800x600?text=ER+Diagram+from+Vertabelo)
+![db](https://github.com/user-attachments/assets/29e78ad9-d500-477c-b94b-14a185628331)
 
 [📄 БД](https://github.com/fpmi-tp2025/tpmp-gr10b-lab4-sashkapro_18_tushitel/blob/main/autoshops.db)
 
