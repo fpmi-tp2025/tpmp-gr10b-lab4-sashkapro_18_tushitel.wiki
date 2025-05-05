@@ -54,8 +54,17 @@
 ---
 <a id="спецификация-проекта"></a>
 # 🛠 Спецификация проекта
-### Диаграмма классов (Vertabelo)
-![Class Diagram](https://via.placeholder.com/600x400?text=Class+Diagram)
+### Диаграмма классов
+![class](https://github.com/user-attachments/assets/cc08c04a-e50d-46e6-8228-67cccc8da500)
+### Диаграмма деятельности
+![actions](https://github.com/user-attachments/assets/d60bf204-bc5b-40c7-9bb1-1c070396dcbd)
+### Диаграмма последовательности
+![seq](https://github.com/user-attachments/assets/de7056f6-f689-403c-a35c-6d2f649a8aea)
+### Диаграмма компонентов
+![comp](https://github.com/user-attachments/assets/d9f65f6b-04a3-4371-9e17-a2c5bcf00932)
+### Диаграмма развертывания
+![razv](https://github.com/user-attachments/assets/0929251d-4b62-4fcb-88fa-f40a61fd46e9)
+
 
 ### Компоненты системы:
 1. **Ядро на C** (main.c) - обработка команд
@@ -81,7 +90,7 @@
 # 🗃 Схема базы данных
 ![ER-диаграмма](https://via.placeholder.com/800x600?text=ER+Diagram+from+Vertabelo)
 
-[📄 SQL-файл для создания БД](database/schema.sql)
+[📄 SQL-файл для создания БД](https://github.com/fpmi-tp2025/tpmp-gr10b-lab4-sashkapro_18_tushitel)
 
 ---
 
