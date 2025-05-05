@@ -88,7 +88,7 @@
 ---
 
 # 📊 Презентация проекта
-[🔗 Ссылка на Google Slides/PPTX](https://docs.google.com/...)  
+[🔗 Ссылка на Google Slides](https://docs.google.com/presentation/d/1A0bCNfoGCQpcDu6rVY8HVUBHtO8uPeMuLDaTd6MlBMY/edit?usp=sharing)  
 
 **Ключевые слайды:**
 1. Распределение задач в команде
