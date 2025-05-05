@@ -12,7 +12,7 @@
 ---
 
 # 👨💻 Индивидуальный проект 1
-**Автор:** [Дмитриев Александр](https://github.com/ваш-логин)  
+**Автор:** [Дмитриев Александр](https://github.com/fpmi-tp2025/tpmp-gr10b-lab4-sashkapro_18_tushitel/wiki/%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B5%D0%B2-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82)  
  
 # 👨💻 Индивидуальный проект 2
 **Автор:** [Гаврилов Артем](https://github.com/fpmi-tp2025/tpmp-gr10b-lab4-sashkapro_18_tushitel/wiki/%D0%93%D0%B0%D0%B2%D1%80%D0%B8%D0%BB%D0%BE%D0%B2-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82)  
