@@ -1,5 +1,4 @@
 
-![use](https://github.com/user-attachments/assets/02bcbf22-5a87-4374-a41a-50bdf3caef59)
 # 🏠 Home
 **Система управления городскими автомастерскими (C/Vertabelo/SQLite)**  
 Проект предназначен для автоматизации учета ремонтов в сети автомастерских.  
@@ -38,7 +37,7 @@
 <a id="функциональные-требования"></a>
 # ⚙️ Функциональные требования
 ### Use Case Diagram
-![Диаграмма](https://via.placeholder.com/600x400?text=Use+Case+Diagram)
+![use](https://github.com/user-attachments/assets/02bcbf22-5a87-4374-a41a-50bdf3caef59)
 
 ### Основные сценарии:
 1. **Добавление ремонта**:
